@@ -1,0 +1,28 @@
+
+h1
+{
+    font-size: 1.60em;
+
+}
+
+h2
+{
+    font-size: 1.40em;
+
+}
+
+h3
+{
+    font-size: 1.40em;
+
+}
+
+.device-list {
+    display: inline-block;
+    text-align: left;
+    font-size: 1.5em;
+}
+
+.link {
+    font-size: 1.8em;
+}
